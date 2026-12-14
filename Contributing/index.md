@@ -62,6 +62,12 @@ repository for the wiki. If you need help, contact
 - Links to private repos in the BMI-UC org are fine (only accessible to members
   of the BMI-UC github org)
 
+## Github Flow
+- Major changes and the first-time contributions should all be made using [Github flow](https://docs.github.com/en/get-started/using-github/github-flow)
+
+![](https://user-images.githubusercontent.com/12570515/262074692-01e51004-343b-43dc-9f54-4662a69d7384.png)
+- Minor changes can be made directly to the main branch
+
 ## Issues and Discussions
 
 - If there is a technical issue with the wiki, file an issue on the
