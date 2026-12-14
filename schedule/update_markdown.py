@@ -21,7 +21,7 @@ def fetch_google_sheet_csv(url, sheet_name=None):
 #    response.raise_for_status()
 #    return pd.read_csv(io.StringIO(response.text))
 
-def update_markdown(df, filename="README.md"):
+def update_markdown(df, filename="index.md"):
     """Convert DataFrame to Markdown and write the schedule page."""
     with open(filename, 'w', encoding='utf-8') as f:
 
