@@ -38,6 +38,6 @@ the `templates` directory.
 
 ## Schedule Page: BMI Student Association
 
-The journal club meeting agenda is hosted at [Schedule](../schedule/index.md)
-The schedule is pulled from a shared google sheet via a github action, which runs every hour if needed.
-Instructions for updating can be found here: [How to Update](../schedule/how-to-update.md)
+- The journal club meeting agenda is hosted at [Schedule](../schedule/index.md).
+- The schedule is pulled from a shared google sheet via a github action, which runs every hour if needed.
+- Instructions for updating can be found here: [How to Update](../schedule/how-to-update.md).
